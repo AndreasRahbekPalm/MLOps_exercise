@@ -1,4 +1,5 @@
 from __future__ import annotations
+import torch
 
 import matplotlib.pyplot as plt  # only needed for plotting
 import torch
